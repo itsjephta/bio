@@ -84,7 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             try {
                 // API URL (Backend expected on port 5000)
-                const API_URL = 'http://localhost:5000/send-email';
+                const API_URL = 'https://jephta-backend.onrender.com/send-email';
 
                 const response = await fetch(API_URL, {
                     method: 'POST',
@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // message.addEventListener('input', () => {
             //     submitBtn.disabled = false;
             // });
-            
+
         });
     }
 });
